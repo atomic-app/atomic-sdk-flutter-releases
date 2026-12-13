@@ -1,0 +1,45 @@
+.idea/
+.vagrant/
+.sconsign.dblite
+.svn/
+
+.DS_Store
+*.swp
+profile
+
+DerivedData/
+build/
+GeneratedPluginRegistrant.h
+GeneratedPluginRegistrant.m
+
+.generated/
+
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+
+xcuserdata
+
+*.moved-aside
+
+*.pyc
+*sync/
+Icon?
+.tags*
+
+/Flutter/Generated.xcconfig
+/Flutter/flutter_export_environment.sh
+
+# SwiftPM state from building or opening the atomic_sdk_flutter package standalone
+# (Xcode / swift-package CLI). The sole dependency is pinned exact in Package.swift,
+# so the standalone lockfile is redundant - same policy as the root .gitignore's
+# xcshareddata/swiftpm/Package.resolved entry (PR #188).
+.build/
+.swiftpm/
+Package.resolved

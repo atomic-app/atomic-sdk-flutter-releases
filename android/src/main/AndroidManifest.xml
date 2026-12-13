@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- The card engine's activities declare no theme of their own, so without an
+             application-level theme in the host app (which Flutter apps typically do not
+             set) they inherit the device default, which paints a title bar over their
+             content. This gives them the same theme the engine's own reference app
+             applies application-wide. This manifest merges with higher priority than the
+             engine's, so these attributes win; remove once the engine's activities carry
+             a theme themselves. -->
+        <activity
+            android:name="io.atomic.actioncards.views.shared.FullScreenPopupActivity"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+        <activity
+            android:name="io.atomic.actioncards.views.components.media.VideoPlayerActivity"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+    </application>
+
+</manifest>
